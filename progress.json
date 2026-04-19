@@ -1,0 +1,46 @@
+{
+  "current_level": 1,
+  "current_project": "Huffman or LZ77 compression",
+  "tasks": [
+    {
+      "name": "Huffman or LZ77 compression",
+      "status": "done"
+    },
+    {
+      "name": "JSON parser from scratch",
+      "status": "not done"
+    },
+    {
+      "name": "CSV parser (streaming)",
+      "status": "not done"
+    },
+    {
+      "name": "Regex engine (NFA/backtracking)",
+      "status": "not done"
+    },
+    {
+      "name": "B-tree / Red-Black tree",
+      "status": "not done"
+    },
+    {
+      "name": "Hash map (open addressing/chaining)",
+      "status": "not done"
+    },
+    {
+      "name": "String interning system",
+      "status": "not done"
+    },
+    {
+      "name": "Expression evaluator",
+      "status": "not done"
+    },
+    {
+      "name": "Lexer for simple language",
+      "status": "not done"
+    },
+    {
+      "name": "Stack + heap",
+      "status": "not done"
+    }
+  ]
+}
